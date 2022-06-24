@@ -1,2 +1,2 @@
-1. Linux
-2. Android
+1. [Linux](https://github.com/L0tech/dotfiles/wiki/Linux)
+2. [Android](https://github.com/L0tech/dotfiles/wiki/Android)
